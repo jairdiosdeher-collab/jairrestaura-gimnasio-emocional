@@ -1,0 +1,6 @@
+{
+  "name": "JairRestaura – Gimnasio Emocional",
+  "description": "Aplicación web progresiva de entrenamiento emocional, autoconocimiento, conciencia corporal y regulación saludable. Escucha · Orientación · Fe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
